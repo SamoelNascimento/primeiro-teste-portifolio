@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samoel Silva | Desenvolvedor Júnior</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <header id="header">
+        <div class="logo">Samoel<span class="dot">.</span></div>
+        <nav>
+            <a href="#experiencia">Jornada</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato" class="btn-highlight">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <!-- Camada de fundo 3D -->
+            <div class="hero-3d-layer hero-bg-layer">
+                <div class="hero-3d-shape hero-shape-1"></div>
+                <div class="hero-3d-shape hero-shape-2"></div>
+                <div class="hero-3d-shape hero-shape-3"></div>
+            </div>
+
+            <!-- Camada do meio 3D -->
+            <div class="hero-3d-layer hero-mid-layer">
+                <div class="hero-3d-content">
+                    <p class="saudacao">Olá! Eu sou o</p>
+                    <h1>Samoel Silva</h1>
+                    <h2 class="subtitle">Estudante de GTI</h2>
+                    <p class="bio">Sou um profissional apaixonado por tecnologia, construindo minha base em programação. Atualmente trabalho com suporte de TI, resolvendo problemas do dia a dia, e dedico meus estudos para me tornar um desenvolvedor web completo.</p>
+
+                    <div class="tech-stack">
+                        <i class='bx bxl-html5' title="HTML5"></i>
+                        <i class='bx bxl-css3' title="CSS3"></i>
+                        <i class='bx bxl-javascript' title="JavaScript"></i>
+                        <i class='bx bxl-java' title="Java"></i>
+                        <i class='bx bxl-python' title="Python"></i>
+                        <i class='bx bxl-git' title="Git"></i>
+                    </div>
+
+                    <a href="#projetos" class="magnetic-btn btn-primary">Ver meus projetos <i class='bx bx-down-arrow-alt'></i></a>
+                </div>
+            </div>
+
+            <!-- Camada da frente 3D -->
+            <div class="hero-3d-layer hero-fg-layer">
+                <div class="hero-3d-float hero-float-1"></div>
+                <div class="hero-3d-float hero-float-2"></div>
+            </div>
+        </section>
+
+        <section id="experiencia">
+            <h2 class="section-title fade-in">Minha Experiência</h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Estagiário de TI (Suporte Técnico)</h3>
+                        <span class="date">UNIAENE | 2026 - Presente</span>
+                        <p>Presto suporte diário aos usuários da instituição. Minhas responsabilidades incluem o conserto e manutenção de computadores, gerenciamento do sistema Cadastro Fácil, suporte ao funcionamento das catracas de acesso e manutenção da telefonia em geral.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Jovem Aprendiz (Auxiliar de TI)</h3>
+                        <span class="date">Escola Sophie Link | 2022</span>
+                        <p>Minha primeira oportunidade na área de TI. Atuei auxiliando os professores nas aulas, dando suporte aos computadores do laboratório e ajudando na área de redes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2 class="section-title fade-in">Meus Projetos de Estudo</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card tilt-card fade-in">
+                    <div class="card-image pokedex-bg"></div>
+                    <div class="card-content">
+                        <h3>Pokédex Interativa</h3>
+                        <p>Projeto de estudo criado para treinar o consumo de APIs (PokéAPI). Utilizei JavaScript para listar os personagens dinamicamente e criei uma barra de pesquisa funcional.</p>
+                        <div class="tags">
+                            <span>HTML/CSS</span><span>JavaScript</span><span>Fetch API</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/samuelsilvadonascimento9-svg/pokedex" target="_blank"><i class='bx bxl-github'></i> Código</a>
+                            <a href="https://samuelsilvadonascimento9-svg.github.io/PokedexSams/" target="_blank"><i class='bx bx-link-external'></i> Ver site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card tilt-card fade-in">
+                    <div class="card-image java-bg"></div>
+                    <div class="card-content">
+                        <h3>Gestão de Refeições</h3>
+                        <p>Sistema desenvolvido durante a faculdade para praticar a lógica de programação. Ele gerencia o cadastro e o fluxo de refeições de um restaurante.</p>
+                        <div class="tags">
+                            <span>Java</span><span>Lógica de Programação</span>
+                        </div>
+                        <div class="card-links">
+                             <a href="https://github.com/samuelsilvadonascimento9-svg/sistema-refeicoes" target="_blank"><i class='bx bxl-github'></i> Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="fade-in">
+            <h2>Vamos conversar?</h2>
+            <p>Estou em busca da minha primeira oportunidade oficial como Desenvolvedor. Se você procura alguém dedicado e com facilidade para aprender, entre em contato!</p>
+            
+            <div class="contact-links">
+                <a href="mailto:samuelsilvadonasciemnto9@gmail.com" class="magnetic-btn btn-contact">
+                    <i class='bx bx-envelope'></i> Enviar E-mail
+                </a>
+                <a href="https://www.linkedin.com/in/samuel-silva-do-nascimento-365498323" target="_blank" class="magnetic-btn btn-contact-outline">
+                    <i class='bx bxl-linkedin-square'></i> LinkedIn
+                </a>
+                <a href="https://github.com/samuelsilvadonascimento9-svg" target="_blank" class="magnetic-btn btn-contact-outline">
+                    <i class='bx bxl-github'></i> GitHub
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
